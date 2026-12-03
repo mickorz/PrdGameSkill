@@ -11,11 +11,14 @@
 ```
 rule-baselines/
   README.md                  本文件（总契约）
+  使用交接指南.md             给新检查 skill 的接入指南（如何引用本库执行检查）
   hzmj/                      杭州麻将项目基准
     README.md                基准明细（来源、统计、引用契约）
     flow-handler/            41 个流程规范（总览 + 01~40 号）
     legacy-prd.md            老 PRD 产品基准（杭州麻将产品需求文档PRD.md）
 ```
+
+新 skill 接入请从 `使用交接指南.md` 开始；本 README 与 `hzmj/README.md` 是资产自描述契约。
 
 ## 现状统计（2026-11-13 run 实测）
 
